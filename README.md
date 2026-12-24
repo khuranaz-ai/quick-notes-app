@@ -1,3 +1,5 @@
+<img src="logo.png" width="96" height="96" alt="Quick notes logo">
+
 # Quick notes
 
 Notes that sit on your Windows desktop wallpaper, under every other window. No account, no browser. Your notes stay on your computer.
