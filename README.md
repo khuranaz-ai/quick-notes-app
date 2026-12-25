@@ -2,7 +2,7 @@
 
 # Quick notes
 
-Notes that sit on your Windows desktop wallpaper, under every other window. No account, no browser. Your notes stay on your computer.
+Notes that sit on your Windows desktop wallpaper, under every other window. Your notes stay on your computer. To have the same notes on your phone, click the settings icon and choose **Sign in**.
 
 ## Install
 
